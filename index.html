@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcard Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Flashcard Quiz</h1>
+    <p id="counter"></p>
+    <div id="card" aria-live="polite">
+      <p id="side">Question</p>
+      <p id="text">Loading…</p>
+    </div>
+    <div class="row">
+      <button id="prev">Previous</button>
+      <button id="flip" class="primary">Show Answer</button>
+      <button id="next">Next</button>
+    </div>
+    <div class="row">
+      <button id="edit">Edit card</button>
+      <button id="delete">Delete card</button>
+    </div>
+    <form id="form">
+      <h2 id="formTitle">Add a card</h2>
+      <label>Question <textarea id="question" required maxlength="500"></textarea></label>
+      <label>Answer <textarea id="answer" required maxlength="1000"></textarea></label>
+      <div class="row">
+        <button class="primary" id="save">Add card</button>
+        <button type="button" id="cancel" hidden>Cancel</button>
+      </div>
+    </form>
+    <p id="error" role="alert"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
